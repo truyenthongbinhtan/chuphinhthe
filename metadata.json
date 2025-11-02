@@ -1,0 +1,7 @@
+{
+  "name": "Tạo ảnh thẻ thầy Đạt Ka",
+  "description": "Tạo ảnh thẻ chuyên nghiệp từ bất kỳ bức ảnh nào bằng công nghệ AI tiên tiến. Tùy chỉnh trang phục, nền, kiểu tóc và nhiều hơn nữa.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
